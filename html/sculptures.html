@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sculptures - ArtVista Gallery</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: url('./images/sculpture/pic7.png') no-repeat center center fixed;
+      background-size: cover;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .card {
+      background-color: rgba(255, 255, 255, 0.9);
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: scale(1.02);
+    }
+
+    .card img {
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .large-img { height: 350px; }
+    .medium-img { height: 220px; }
+    .small-img { height: 150px; }
+
+    .card-body { padding: 15px; }
+
+    .card-text {
+      margin-bottom: 0.3rem;
+      font-size: 0.95rem;
+    }
+
+    .price-tag {
+      font-weight: bold;
+      color: #d35400;
+      font-size: 1.05rem;
+    }
+
+    .extra-description {
+      font-size: 0.85rem;
+      color: #555;
+      margin-top: 5px;
+    }
+
+    h1 {
+      color: #fff;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+    }
+
+    .back-btn {
+      background-color: #fff;
+      border: none;
+      border-radius: 20px;
+      padding: 8px 20px;
+      font-weight: bold;
+      color: #444;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      margin-bottom: 20px;
+    }
+
+    .add-to-cart, .buy-now {
+      width: 48%;
+      font-weight: 500;
+      font-size: 0.85rem;
+    }
+
+    footer {
+      background-color: rgba(0, 0, 0, 0.7);
+      color: white;
+      padding: 40px 0;
+      margin-top: 60px;
+    }
+
+    footer a {
+      text-decoration: none;
+      color: #f4f4f4;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    .toast-message {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background-color: #28a745;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      font-weight: bold;
+      z-index: 1000;
+      opacity: 0;
+      transition: opacity 0.3s ease-in-out;
+    }
+
+    .toast-message.show {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container my-5">
+  <div class="text-start">
+    <a href="../index.html">
+      <button class="back-btn">← Back to Home</button>
+    </a>
+  </div>
+
+  <h1 class="text-center mb-3">🗿 Sculptures Gallery</h1>
+
+  <div class="row g-4">
+    <!-- Greek Bust -->
+<div class="col-md-6">
+  <div class="card h-100">
+    <img src="./images/sculpture/pic2.png" class="card-img-top large-img" alt="Greek Bust">
+    <div class="card-body">
+      <p class="card-text">"Greek Bust" – A timeless symbol of classical beauty.</p>
+      <div class="price-tag">₹18,000</div>
+      <div class="d-flex justify-content-between mt-3">
+        <button class="btn btn-sm btn-outline-primary add-to-cart">Add to Cart</button>
+        <button class="btn btn-sm btn-success buy-now">Buy Now</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bronze Horse -->
+<div class="col-md-3">
+  <div class="card h-100">
+    <img src="./images/sculpture/pic3.png" class="card-img-top medium-img" alt="Bronze Horse">
+    <div class="card-body">
+      <p class="card-text">"Bronze Horse" – Power and motion captured in metal.</p>
+      <div class="price-tag">₹13,500</div>
+      <div class="d-flex justify-content-between mt-3">
+        <button class="btn btn-sm btn-outline-primary add-to-cart">Add to Cart</button>
+        <button class="btn btn-sm btn-success buy-now">Buy Now</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Minimalist Form -->
+<div class="col-md-3">
+  <div class="card h-100">
+    <img src="./images/sculpture/pic4.png" class="card-img-top small-img" alt="Minimalist Form">
+    <div class="card-body">
+      <p class="card-text">"Minimalist Form"</p>
+      <div class="price-tag">₹10,000</div>
+      <div class="extra-description">A bold expression of space and shape.</div>
+      <div class="d-flex justify-content-between mt-3">
+        <button class="btn btn-sm btn-outline-primary add-to-cart">Add to Cart</button>
+        <button class="btn btn-sm btn-success buy-now">Buy Now</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modern Torso -->
+<div class="col-md-4">
+  <div class="card h-100">
+    <img src="./images/sculpture/pic5.png" class="card-img-top medium-img" alt="Modern Torso">
+    <div class="card-body">
+      <p class="card-text">"Modern Torso" – Contemporary curves and balance.</p>
+      <div class="price-tag">₹11,800</div>
+      <div class="d-flex justify-content-between mt-3">
+        <button class="btn btn-sm btn-outline-primary add-to-cart">Add to Cart</button>
+        <button class="btn btn-sm btn-success buy-now">Buy Now</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Stone Guardian -->
+<div class="col-md-4">
+  <div class="card h-100">
+    <img src="./images/sculpture/pic6.png" class="card-img-top medium-img" alt="Stone Guardian">
+    <div class="card-body">
+      <p class="card-text">"Stone Guardian" – A watchful gaze through the ages.</p>
+      <div class="price-tag">₹16,200</div>
+      <div class="d-flex justify-content-between mt-3">
+        <button class="btn btn-sm btn-outline-primary add-to-cart">Add to Cart</button>
+        <button class="btn btn-sm btn-success buy-now">Buy Now</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Eastern Idol -->
+<div class="col-md-4">
+  <div class="card h-100">
+    <img src="./images/sculpture/pic7.png" class="card-img-top small-img" alt="Eastern Idol">
+    <div class="card-body">
+      <p class="card-text">"Eastern Idol"</p>
+      <div class="price-tag">₹9,000</div>
+      <div class="extra-description">Spiritual strength and serenity combined.</div>
+      <div class="d-flex justify-content-between mt-3">
+        <button class="btn btn-sm btn-outline-primary add-to-cart">Add to Cart</button>
+        <button class="btn btn-sm btn-success buy-now">Buy Now</button>
+      </div>
+    </div>
+  </div>
+</div>
+<footer>
+  <div class="container text-center">
+    <p>&copy; 2025 ArtVista Gallery | All Rights Reserved</p>
+    <p>Follow us: Instagram | Facebook | Twitter</p>
+  </div>
+</footer>
+<script>
+  function showToast(message) {
+    const toast = document.createElement('div');
+    toast.className = 'toast-message';
+    toast.textContent = message;
+    document.body.appendChild(toast);
+    setTimeout(() => toast.classList.add('show'), 100);
+    setTimeout(() => {
+      toast.classList.remove('show');
+      setTimeout(() => toast.remove(), 300);
+    }, 3000);
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const cartButtons = document.querySelectorAll(".add-to-cart");
+    const buyNowButtons = document.querySelectorAll(".buy-now");
+
+    cartButtons.forEach(button => {
+      button.addEventListener("click", () => {
+        const card = button.closest(".card");
+        const productText = card.querySelector(".card-text")?.innerText || "Item";
+        const nameOnly = productText.split("–")[0].replace(/["']/g, '').trim();
+        showToast(`✅ Successfully added to cart: ${nameOnly}`);
+      });
+    });
+
+    buyNowButtons.forEach(button => {
+      button.addEventListener("click", () => {
+        const card = button.closest(".card");
+        const productText = card.querySelector(".card-text")?.innerText || "ArtVista Product";
+        const nameOnly = productText.split("–")[0].replace(/["']/g, '').trim();
+        const encodedName = encodeURIComponent(nameOnly);
+        window.location.href = `form.html?product=${encodedName}`;
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
+
+

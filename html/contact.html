@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us - ArtVista Gallery</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: Arial, sans-serif;
+      background: url('./images/paintings/starry night.png') no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    .contact-container {
+      background-color: rgba(255, 255, 255, 0.85);
+      padding: 40px;
+      border-radius: 12px;
+      margin-top: 60px;
+    }
+
+    .back-btn {
+      background-color: #343a40;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      padding: 8px 20px;
+      font-weight: bold;
+      text-decoration: none;
+      margin-bottom: 20px;
+      display: inline-block;
+    }
+
+    .back-btn:hover {
+      background-color: #212529;
+    }
+
+    footer {
+      background-color: rgba(0, 0, 0, 0.7);
+      color: white;
+      padding: 30px 0;
+      margin-top: 60px;
+    }
+
+    footer a {
+      color: #ccc;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+      color: white;
+    }
+
+    .form-control {
+      border-radius: 8px;
+    }
+
+    .form-label {
+      font-weight: 500;
+    }
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container contact-container">
+  <a href="../index.html" class="back-btn">← Back to Home</a>
+  <h1 class="text-center mb-4">📬 Contact ArtVista Gallery</h1>
+  <p class="text-center">We’d love to hear from you! Whether it’s feedback, inquiries, or collaboration—feel free to get in touch.</p>
+
+  <form class="mt-4" id="contactForm">
+    <div class="mb-3">
+      <label for="name" class="form-label">Your Name</label>
+      <input type="text" class="form-control" id="name" placeholder="">
+    </div>
+    <div class="mb-3">
+      <label for="email" class="form-label">Email address</label>
+      <input type="email" class="form-control" id="email" placeholder="example@mail.com">
+    </div>
+    <div class="mb-3">
+      <label for="message" class="form-label">Message</label>
+      <textarea class="form-control" id="message" rows="4" placeholder="Type your message here..."></textarea>
+    </div>
+    <button type="submit" class="btn btn-dark px-4" id="btn">Send Message</button>
+  </form>
+  <div id="popupMsg" class="alert alert-success mt-4 hidden" role="alert">
+    Contact details saved successfully!
+    <button id="closeBtn" type="button" class="btn-close"></button>
+  </div>
+</div>
+
+<footer>
+  <div class="container text-center">
+    <p>&copy; 2025 ArtVista Gallery | All Rights Reserved</p>
+    <p>Follow us: Instagram | Facebook | Twitter</p>
+  </div>
+</footer>
+
+<script>
+  var form = document.getElementById("contactForm");
+
+  var nameInput = document.getElementById("name");
+  var emailInput = document.getElementById("email");
+  var messageInput = document.getElementById("message");
+  var popupMsg = document.getElementById("popupMsg");
+  var closeBtn = document.getElementById("closeBtn");
+
+  form.addEventListener("submit", function(event) {
+    event.preventDefault(); 
+    popupMsg.className = "alert alert-success mt-4";
+    nameInput.value = "";
+    emailInput.value = "";
+    messageInput.value = "";
+  });
+  closeBtn.addEventListener("click", function() {
+    popupMsg.className = "alert alert-success mt-4 hidden";
+  });
+  var button=document.getElementById("btn");
+  button.style.backgroundColor="black";
+</script>
+
+
+</body>
+</html>
+
